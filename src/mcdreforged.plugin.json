@@ -1,0 +1,16 @@
+{
+    "id": "mputils",
+    "version": "0.1.0",
+    "name": "MCDRPluginUtils",
+    "description": {
+        "en_us": "a plugin type of module `mputils`",
+        "zh_cn": "mputils 的插件版"
+    },
+    "author": [
+        "xieyuen"
+    ],
+    "link": "https://github.com/xieyuen/MCDRPluginUtils",
+    "dependencies": {
+        "python": ">=3.12"
+    }
+}
